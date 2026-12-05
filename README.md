@@ -20,7 +20,7 @@
   <table>
     <tr>
       <td width="33%" align="center"><h2><!-- contribution-count:start -->122<!-- contribution-count:end --></h2>public contributions<br />in <strong><!-- contribution-year:start -->2026<!-- contribution-year:end --></strong></td>
-      <td width="33%" align="center"><h2><!-- public-repo-count:start -->35<!-- public-repo-count:end --></h2>public repositories</td>
+      <td width="33%" align="center"><h2><!-- public-repo-count:start -->37<!-- public-repo-count:end --></h2>public repositories</td>
       <td width="33%" align="center"><h2>03</h2>products in production</td>
     </tr>
   </table>

@@ -16,9 +16,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-stats-dark.svg?v=2026-122" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-stats-light.svg?v=2026-122" />
-    <img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-stats-light.svg?v=2026-122" alt="GitHub activity and project delivery metrics" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-stats-dark.svg?v=2026-123" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-stats-light.svg?v=2026-123" />
+    <img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-stats-light.svg?v=2026-123" alt="GitHub activity and project delivery metrics" width="100%" />
   </picture>
 </div>
 

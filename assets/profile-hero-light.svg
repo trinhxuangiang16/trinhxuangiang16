@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">Trinh Xuan Giang — Web Engineer</title>
+  <desc id="desc">Interfaces that hold up. A web engineering introduction beside a cinema seat hold model.</desc>
+  <defs>
+    <pattern id="flow-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e1e8f1" stroke-width="1" opacity=".45"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="460" rx="18" fill="#f7f9fc" stroke="#cfdae8"/>
+  <text x="36" y="58" fill="#214ea8" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">WEB ENGINEER  /  HO CHI MINH CITY</text>
+  <text x="36" y="139" fill="#182335" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-2.7">Interfaces that</text>
+  <text x="36" y="201" fill="#a82c4e" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-3">hold up.</text>
+  <text x="38" y="250" fill="#34445d" font-family="Segoe UI,Arial,sans-serif" font-size="15">I build full-stack web products with React,</text>
+  <text x="38" y="274" fill="#34445d" font-family="Segoe UI,Arial,sans-serif" font-size="15">Next.js and Node.js, from the first interaction</text>
+  <text x="38" y="298" fill="#34445d" font-family="Segoe UI,Arial,sans-serif" font-size="15">to deployment.</text>
+  <rect x="36" y="327" width="228" height="44" rx="11" fill="#b22f55"/>
+  <text x="54" y="355" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Explore selected work</text>
+  <text x="239" y="355" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">↘</text>
+  <rect x="276" y="327" width="134" height="44" rx="11" fill="#f7f9fc" stroke="#b4c5dc"/>
+  <text x="295" y="355" fill="#182335" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Portfolio</text>
+  <text x="375" y="355" fill="#214ea8" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">↗</text>
+  <text x="38" y="407" fill="#6d7c91" font-family="Consolas,monospace" font-size="10" letter-spacing=".5">UIT · INFORMATION TECHNOLOGY</text>
+  <text x="275" y="407" fill="#6d7c91" font-family="Consolas,monospace" font-size="10">/</text>
+  <text x="293" y="407" fill="#6d7c91" font-family="Consolas,monospace" font-size="10" letter-spacing=".3">FRONTEND TO INFRASTRUCTURE</text>
+
+  <rect x="518" y="24" width="416" height="410" rx="18" fill="#ffffff" stroke="#cfdae8"/>
+  <rect x="520" y="115" width="412" height="317" fill="url(#flow-grid)"/>
+  <text x="542" y="59" fill="#a82c4e" font-family="Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.2">MOVI.E / BOOKING LOGIC</text>
+  <text x="542" y="88" fill="#182335" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">A seat hold is a promise.</text>
+  <text x="891" y="61" text-anchor="end" fill="#6d7c91" font-family="Consolas,monospace" font-size="10">MODEL 01</text>
+  <path d="M542 111H910" stroke="#e1e8f1"/>
+  <path d="M613 135Q726 150 839 135" fill="none" stroke="#9fb2cd" stroke-width="1.2"/>
+  <text x="726" y="132" text-anchor="middle" fill="#6d7c91" font-family="Consolas,monospace" font-size="9" letter-spacing="1.1">CINEMA SCREEN</text>
+
+  <g font-family="Consolas,monospace" font-size="10" text-anchor="middle">
+    <g fill="#f1f5fb" stroke="#b4c5dc">
+      <rect x="548" y="158" width="50" height="28" rx="8"/><rect x="606" y="158" width="50" height="28" rx="8"/><rect x="664" y="158" width="50" height="28" rx="8"/><rect x="722" y="158" width="50" height="28" rx="8"/><rect x="780" y="158" width="50" height="28" rx="8"/><rect x="838" y="158" width="50" height="28" rx="8"/>
+      <rect x="548" y="194" width="50" height="28" rx="8"/><rect x="606" y="194" width="50" height="28" rx="8"/><rect x="664" y="194" width="50" height="28" rx="8"/><rect x="780" y="194" width="50" height="28" rx="8"/><rect x="838" y="194" width="50" height="28" rx="8"/>
+      <rect x="606" y="230" width="50" height="28" rx="8"/><rect x="664" y="230" width="50" height="28" rx="8"/><rect x="722" y="230" width="50" height="28" rx="8"/><rect x="838" y="230" width="50" height="28" rx="8"/>
+      <rect x="548" y="266" width="50" height="28" rx="8"/><rect x="606" y="266" width="50" height="28" rx="8"/><rect x="664" y="266" width="50" height="28" rx="8"/><rect x="722" y="266" width="50" height="28" rx="8"/><rect x="780" y="266" width="50" height="28" rx="8"/><rect x="838" y="266" width="50" height="28" rx="8"/>
+    </g>
+    <g fill="#4d5e77">
+      <text x="573" y="176">A1</text><text x="631" y="176">A2</text><text x="689" y="176">A3</text><text x="747" y="176">A4</text><text x="805" y="176">A5</text><text x="863" y="176">A6</text>
+      <text x="573" y="212">B1</text><text x="631" y="212">B2</text><text x="689" y="212">B3</text><text x="805" y="212">B5</text><text x="863" y="212">B6</text>
+      <text x="631" y="248">C2</text><text x="689" y="248">C3</text><text x="747" y="248">C4</text><text x="863" y="248">C6</text>
+      <text x="573" y="284">D1</text><text x="631" y="284">D2</text><text x="689" y="284">D3</text><text x="747" y="284">D4</text><text x="805" y="284">D5</text><text x="863" y="284">D6</text>
+    </g>
+    <g fill="#e9eff7" stroke="#d7e0ec"><rect x="664" y="158" width="50" height="28" rx="8"/><rect x="548" y="230" width="50" height="28" rx="8"/></g>
+    <g fill="#8393a8"><text x="689" y="176">A3</text><text x="573" y="248">C1</text></g>
+    <g fill="#dbe8fa" stroke="#97b1d5"><rect x="780" y="158" width="50" height="28" rx="8"/><rect x="780" y="230" width="50" height="28" rx="8"/></g>
+    <g fill="#34517c"><text x="805" y="176">A5</text><text x="805" y="248">C5</text></g>
+    <rect x="722" y="194" width="50" height="28" rx="8" fill="#b22f55" stroke="#b22f55"/>
+    <text x="747" y="212" fill="#ffffff" font-weight="700">B4</text>
+  </g>
+
+  <g font-family="Consolas,monospace" font-size="9" fill="#6d7c91">
+    <rect x="598" y="313" width="8" height="8" rx="2" fill="#ffffff" stroke="#b4c5dc"/><text x="612" y="321">AVAILABLE</text>
+    <rect x="690" y="313" width="8" height="8" rx="2" fill="#dbe8fa" stroke="#97b1d5"/><text x="704" y="321">HELD</text>
+    <rect x="752" y="313" width="8" height="8" rx="2" fill="#b22f55"/><text x="766" y="321">SELECTED</text>
+  </g>
+  <path d="M542 341H910" stroke="#e1e8f1"/>
+  <g font-family="Consolas,monospace" font-size="9" fill="#4d5d75">
+    <text x="542" y="362" fill="#214ea8" font-weight="700">01</text><text x="542" y="378">SELECT</text>
+    <text x="680" y="362" fill="#214ea8" font-weight="700">02</text><text x="680" y="378">HOLD</text>
+    <text x="818" y="362" fill="#214ea8" font-weight="700">03</text><text x="818" y="378">CONFIRM</text>
+  </g>
+  <text x="542" y="410" fill="#6d7c91" font-family="Segoe UI,Arial,sans-serif" font-size="10">Timed release · Concurrency-safe confirmation</text>
+</svg>

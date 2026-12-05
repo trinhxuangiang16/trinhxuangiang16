@@ -1,4 +1,4 @@
-"""Refresh the profile README from GitHub's public contribution calendar."""
+"""Refresh the profile contribution total in theme-aware snapshot SVGs."""
 
 from __future__ import annotations
 
@@ -21,9 +21,8 @@ YEAR_MARKER = re.compile(
     r"(?P<before><!-- contribution-year:start -->)\d{4}"
     r"(?P<after><!-- contribution-year:end -->)"
 )
-REPO_COUNT_MARKER = re.compile(
-    r"(?P<before><!-- public-repo-count:start -->)\d+"
-    r"(?P<after><!-- public-repo-count:end -->)"
+VERSION_MARKER = re.compile(
+    r"(?P<prefix>profile-stats-(?:light|dark)\.svg\?v=)\d{4}-\d+"
 )
 QUERY = """
 query ($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -33,15 +32,12 @@ query ($login: String!, $from: DateTime!, $to: DateTime!) {
         totalContributions
       }
     }
-    repositories(privacy: PUBLIC, first: 1) {
-      totalCount
-    }
   }
 }
 """
 
 
-def fetch_profile_stats(token: str, username: str, year: int, now: datetime) -> tuple[int, int]:
+def fetch_public_contributions(token: str, username: str, year: int, now: datetime) -> int:
     payload = {
         "query": QUERY,
         "variables": {
@@ -73,18 +69,24 @@ def fetch_profile_stats(token: str, username: str, year: int, now: datetime) -> 
         raise RuntimeError(f"GitHub GraphQL returned an error: {messages}")
 
     try:
-        user = result["data"]["user"]
-        contributions = int(user["contributionsCollection"]["contributionCalendar"]["totalContributions"])
-        repositories = int(user["repositories"]["totalCount"])
-        return contributions, repositories
+        return int(
+            result["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+        )
     except (KeyError, TypeError, ValueError) as error:
         raise RuntimeError("GitHub GraphQL response did not include a contribution total") from error
 
 
-def replace_marker(text: str, marker: re.Pattern[str], value: int) -> str:
-    updated, replacements = marker.subn(lambda match: f"{match['before']}{value}{match['after']}", text, count=1)
-    if replacements != 1:
-        raise RuntimeError(f"Expected exactly one README marker for {marker.pattern}")
+def replace_markers(text: str, marker: re.Pattern[str], value: int) -> str:
+    updated, replacements = marker.subn(lambda match: f"{match['before']}{value}{match['after']}", text)
+    if replacements == 0:
+        raise RuntimeError(f"Could not find README/SVG markers for {marker.pattern}")
+    return updated
+
+
+def replace_version(text: str, version: str) -> str:
+    updated, replacements = VERSION_MARKER.subn(lambda match: f"{match['prefix']}{version}", text)
+    if replacements == 0:
+        raise RuntimeError("Could not find profile snapshot image version URLs in README.md")
     return updated
 
 
@@ -96,20 +98,32 @@ def main() -> int:
 
     now = datetime.now(timezone.utc)
     year = now.year
-    count, repository_count = fetch_profile_stats(token, username, year, now)
+    count = fetch_public_contributions(token, username, year, now)
 
-    readme_path = Path(__file__).resolve().parents[2] / "README.md"
-    content = readme_path.read_text(encoding="utf-8")
-    updated = replace_marker(content, COUNT_MARKER, count)
-    updated = replace_marker(updated, YEAR_MARKER, year)
-    updated = replace_marker(updated, REPO_COUNT_MARKER, repository_count)
+    repository_root = Path(__file__).resolve().parents[2]
+    files = [
+        repository_root / "README.md",
+        repository_root / "assets/profile-stats-light.svg",
+        repository_root / "assets/profile-stats-dark.svg",
+    ]
+    updates: dict[Path, str] = {}
+    for path in files:
+        original = path.read_text(encoding="utf-8")
+        if path.name == "README.md":
+            updated = replace_version(original, f"{year}-{count}")
+        else:
+            updated = replace_markers(original, COUNT_MARKER, count)
+            updated = replace_markers(updated, YEAR_MARKER, year)
+        if updated != original:
+            updates[path] = updated
 
-    if updated == content:
-        print(f"Public contributions and repository total are unchanged: {count}, {repository_count} in {year}.")
+    if not updates:
+        print(f"Public contribution total is unchanged: {count} in {year}.")
         return 0
 
-    readme_path.write_text(updated, encoding="utf-8", newline="\n")
-    print(f"Updated public contributions to {count} in {year}; public repositories: {repository_count}.")
+    for path, content in updates.items():
+        path.write_text(content, encoding="utf-8", newline="\n")
+    print(f"Updated the public contribution display to {count} in {year}.")
     return 0
 
 

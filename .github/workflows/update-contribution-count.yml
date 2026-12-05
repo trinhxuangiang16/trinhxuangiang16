@@ -1,0 +1,48 @@
+name: Sync public contribution count
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/scripts/update_contribution_count.py"
+      - ".github/workflows/update-contribution-count.yml"
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contribution-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Read GitHub contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: trinhxuangiang16
+        run: python .github/scripts/update_contribution_count.py
+
+      - name: Commit changed total
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Contribution total is unchanged."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(profile): sync public contribution total"
+          git push origin HEAD:main

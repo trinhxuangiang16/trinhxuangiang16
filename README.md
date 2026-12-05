@@ -1,105 +1,91 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;color=0D1117&amp;height=190&amp;section=header&amp;text=TRINH%20XUAN%20GIANG&amp;fontSize=46&amp;fontColor=F0F3F6&amp;animation=fadeIn&amp;fontAlignY=42&amp;desc=WEB%20ENGINEER%20%2F%20HO%20CHI%20MINH%20CITY&amp;descSize=15&amp;descColor=FF8BA3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;color=F3F4F6&amp;height=190&amp;section=header&amp;text=TRINH%20XUAN%20GIANG&amp;fontSize=46&amp;fontColor=111827&amp;animation=fadeIn&amp;fontAlignY=42&amp;desc=WEB%20ENGINEER%20%2F%20HO%20CHI%20MINH%20CITY&amp;descSize=15&amp;descColor=B22F55" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=F3F4F6&amp;height=190&amp;section=header&amp;text=TRINH%20XUAN%20GIANG&amp;fontSize=46&amp;fontColor=111827&amp;animation=fadeIn&amp;fontAlignY=42&amp;desc=WEB%20ENGINEER%20%2F%20HO%20CHI%20MINH%20CITY&amp;descSize=15&amp;descColor=B22F55" alt="Trinh Xuan Giang · Web Engineer" width="100%" />
+  </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:161b22&height=180&section=header&text=Tr%E1%BB%8Bnh%20Xu%C3%A2n%20Giang&fontSize=44&fontColor=58A6FF&animation=fadeIn&fontAlignY=42&desc=%E2%80%94%20Fullstack%20Developer%20%E2%80%94&descSize=16&descColor=8b949e&descAlignY=64" width="100%"/>
+  <p><strong>Web Engineer</strong> building thoughtful interfaces and dependable products from first interaction to deployment.</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&lines=Turning+ideas+into+clean+web+apps;JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;React+%E2%80%A2+Next.js+%E2%80%A2+Angular" alt="typing"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=trinhxuangiang16&style=flat-square&color=58A6FF&label=Profile+views"/>
-
+  <p>
+    <a href="https://trinhxuangiang.me"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20site-B22F55?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/giang-tr%E1%BB%8Bnh-650551372"><img src="https://img.shields.io/badge/LINKEDIN-Connect-29324A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:trinhgiang.dev16@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-29324A?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  </p>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> About Me
+## Profile snapshot
 
 <div align="center">
-
-Fullstack developer building fast, maintainable web apps from UI to API.<br/>
-Modern front-ends with **React / Next.js / Angular**, backends with **Node.js**.<br/>
-Strong TypeScript mindset, clean architecture, pixel-perfect delivery.<br/>
-A fast learner who ships, iterates, and cares about real product value.
-
+  <table>
+    <tr>
+      <td width="33%" align="center"><h2><!-- contribution-count:start -->122<!-- contribution-count:end --></h2>public contributions<br />in <strong><!-- contribution-year:start -->2026<!-- contribution-year:end --></strong></td>
+      <td width="33%" align="center"><h2><!-- public-repo-count:start -->35<!-- public-repo-count:end --></h2>public repositories</td>
+      <td width="33%" align="center"><h2>03</h2>products in production</td>
+    </tr>
+  </table>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+I’m an Information Technology student at UIT (2025–2027) and a CyberSoft Fullstack Developer graduate. I recently worked as a Frontend Developer Intern at LizAl Vietnam and as a Frontend Tutor at FUNiX.
 
-## 🛠️ Tech Stack
+My day-to-day focus is product UI, maintainable TypeScript and dependable Node.js APIs.
+
+## Contribution rhythm
+
+The contribution and repository totals sync hourly with GitHub. They change only when GitHub reports different values. The animation below is generated from the same contribution graph.
 
 <div align="center">
-
-**Languages** &nbsp;·&nbsp; **Frameworks** &nbsp;·&nbsp; **Database** &nbsp;·&nbsp; **Tools**
-
-<img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark" height="44"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,express&theme=dark" height="44"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark" height="44"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" height="44"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake following my GitHub contribution graph" src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+## Selected work
 
-## 📊 GitHub Activity
+### MOVI.E · Cinema booking
+
+A full-stack cinema booking system built around reliable seat availability: timed seat holds, automatic release, conflict-safe booking transactions and QR ticket checks.
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats-nu-mocha-27.vercel.app/api?username=trinhxuangiang16&show_icons=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e&bg_color=0d1117"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=trinhxuangiang16&hide_border=true&background=0d1117&stroke=30363d&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9"/>
-<img height="165" src="https://github-readme-stats-nu-mocha-27.vercel.app/api/top-langs/?username=trinhxuangiang16&layout=compact&hide_border=true&langs_count=8&title_color=58A6FF&text_color=8b949e&bg_color=0d1117"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=trinhxuangiang16&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&hide_border=true"/>
-
+  <a href="https://movie.trinhxuangiang.me/"><img src="assets/movie-booking.png" alt="MOVI.E cinema booking interface" width="100%" /></a>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<p align="center"><a href="https://movie.trinhxuangiang.me/">LIVE PRODUCT ↗</a> &nbsp;·&nbsp; <a href="https://github.com/trinhxuangiang16/movie-booking-frontend">FRONTEND SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/trinhxuangiang16/movie-backend-capstone">BACKEND SOURCE ↗</a> &nbsp;·&nbsp; <a href="https://api-movie.trinhxuangiang.me/api-docs/">API DOCS ↗</a></p>
 
-## 🐍 Contribution Snake
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="http://elearning.trinhxuangiang.me/"><img src="assets/indev-academy.png" alt="INDEV Academy online learning platform" width="100%" /></a>
+      <h3>INDEV Academy</h3>
+      <p>Three connected portals for learners, instructors and admins, with course progress, assignments, grading and PDF certificates.</p>
+      <a href="http://elearning.trinhxuangiang.me/">LIVE PRODUCT ↗</a> &nbsp;·&nbsp; <a href="https://github.com/trinhxuangiang16/developer-program-elearning-center">FRONTEND ↗</a> &nbsp;·&nbsp; <a href="https://github.com/trinhxuangiang16/e-learning-platform-be">BACKEND ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shop.trinhxuangiang.me/"><img src="assets/boutique-store.png" alt="Boutique premium device storefront" width="100%" /></a>
+      <h3>Boutique</h3>
+      <p>An Apple hardware storefront SPA with a client-side auth and cart sandbox, plus precise pricing with currency.js.</p>
+      <a href="https://shop.trinhxuangiang.me/">LIVE PRODUCT ↗</a> &nbsp;·&nbsp; <a href="https://github.com/trinhxuangiang16/react-shopping-web">SOURCE ↗</a>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
+## Toolkit
 
-<img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/output/github-contribution-grid-snake-dark.svg"/>
+<p>
+  <code>TypeScript</code> &nbsp; <code>JavaScript</code> &nbsp; <code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>Tailwind CSS</code><br />
+  <code>Node.js</code> &nbsp; <code>Express</code> &nbsp; <code>TanStack Query</code> &nbsp; <code>Redux Toolkit</code><br />
+  <code>MySQL</code> &nbsp; <code>MariaDB</code> &nbsp; <code>Prisma</code> &nbsp; <code>Redis</code><br />
+  <code>Docker</code> &nbsp; <code>GitHub Actions</code> &nbsp; <code>Azure</code> &nbsp; <code>Nginx</code>
+</p>
 
-<!-- TODO: cần bật GitHub Action Platane/snk để sinh file này -->
+## Say hello
 
-</div>
+Open to building useful products with thoughtful teams.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-
-## 📌 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/trinhxuangiang16/movie-booking-frontend">
-  <img width="46%" src="https://github-readme-stats-nu-mocha-27.vercel.app/api/pin/?username=trinhxuangiang16&repo=movie-booking-frontend&hide_border=true&title_color=58A6FF&text_color=8b949e&icon_color=58A6FF&bg_color=0d1117"/>
-</a>
-<a href="https://github.com/trinhxuangiang16/3d-ui-smooth">
-  <img width="46%" src="https://github-readme-stats-nu-mocha-27.vercel.app/api/pin/?username=trinhxuangiang16&repo=react-shopping-web&hide_border=true&title_color=58A6FF&text_color=8b949e&icon_color=58A6FF&bg_color=0d1117"/>
-</a>
-
-<!-- TODO: thay REPO_1 / REPO_2 bằng tên repo thật -->
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 📫 Contact
-
-<div align="center">
-
-<a href="mailto:trinhxuangiang16@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58A6FF&labelColor=161b22"/></a>
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=161b22"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58A6FF&labelColor=161b22"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Blog-0d1117?style=for-the-badge&logo=hashnode&logoColor=58A6FF&labelColor=161b22"/></a>
-
-<!-- TODO: cập nhật link LinkedIn / Portfolio / Blog -->
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:161b22,100:0d1117&height=100&section=footer"/>
+<p>
+  <a href="mailto:trinhgiang.dev16@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/giang-tr%E1%BB%8Bnh-650551372">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://trinhxuangiang.me">Portfolio</a>
+</p>

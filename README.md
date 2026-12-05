@@ -83,18 +83,12 @@ A full-stack booking product built around one promise: a seat stays yours while 
 
 ## The toolkit
 
-<table width="100%">
-  <tbody>
-    <tr>
-      <td width="50%"><strong>FRONTEND</strong><br /><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>TanStack Query</code></td>
-      <td width="50%"><strong>BACKEND</strong><br /><code>Node.js</code> <code>Express</code> <code>REST</code> <code>JWT</code> <code>Zod</code></td>
-    </tr>
-    <tr>
-      <td width="50%"><strong>DATA</strong><br /><code>MySQL</code> <code>MariaDB</code> <code>Prisma</code> <code>Redis</code></td>
-      <td width="50%"><strong>DELIVERY</strong><br /><code>Docker</code> <code>GitHub Actions</code> <code>Azure</code> <code>Nginx</code> <code>Vercel</code></td>
-    </tr>
-  </tbody>
-</table>
+<p>
+  <strong>FRONTEND</strong> &nbsp; <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>TanStack Query</code><br />
+  <strong>BACKEND</strong> &nbsp; <code>Node.js</code> <code>Express</code> <code>REST</code> <code>JWT</code> <code>Zod</code><br />
+  <strong>DATA</strong> &nbsp; <code>MySQL</code> <code>MariaDB</code> <code>Prisma</code> <code>Redis</code><br />
+  <strong>DELIVERY</strong> &nbsp; <code>Docker</code> <code>GitHub Actions</code> <code>Azure</code> <code>Nginx</code> <code>Vercel</code>
+</p>
 
 ## Interface experiments
 
@@ -107,14 +101,12 @@ A full-stack booking product built around one promise: a seat stays yours while 
 
 ## Experience & education
 
-<table width="100%">
-  <tbody>
-    <tr><td><strong>Frontend Developer Intern</strong><br />LizAl Vietnam · Ho Chi Minh City</td><td align="right">Jun–Aug 2026</td></tr>
-    <tr><td><strong>Frontend Tutor</strong><br />FUNiX Center</td><td align="right">2023–2026</td></tr>
-    <tr><td><strong>Information Technology</strong><br />University of Information Technology (UIT)</td><td align="right">2025–2027</td></tr>
-    <tr><td><strong>Fullstack Developer Certificate</strong><br />CyberSoft</td><td align="right">2025–2026</td></tr>
-  </tbody>
-</table>
+<p>
+  <code>2026</code> <strong>Frontend Developer Intern</strong> · LizAl Vietnam · Ho Chi Minh City<br />
+  <code>2023–2026</code> <strong>Frontend Tutor</strong> · FUNiX Center<br />
+  <code>2025–2027</code> <strong>Information Technology</strong> · University of Information Technology (UIT)<br />
+  <code>2025–2026</code> <strong>Fullstack Developer Certificate</strong> · CyberSoft
+</p>
 
 <p align="center">
   <a href="mailto:trinhgiang.dev16@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-B22F55?style=for-the-badge&amp;labelColor=202a39" alt="Email Trinh Xuan Giang" /></a>

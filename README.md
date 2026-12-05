@@ -51,7 +51,7 @@ A full-stack booking product built around one promise: a seat stays yours while 
   <a href="https://api-movie.trinhxuangiang.me/api-docs/"><img src="https://img.shields.io/badge/API-DOCS-7257C8?style=flat-square&amp;labelColor=202a39" alt="MOVI.E API documentation" /></a>
 </p>
 
-<table>
+<table width="100%">
   <tbody>
     <tr>
       <td width="50%" valign="top">
@@ -83,7 +83,7 @@ A full-stack booking product built around one promise: a seat stays yours while 
 
 ## The toolkit
 
-<table>
+<table width="100%">
   <tbody>
     <tr>
       <td width="50%"><strong>FRONTEND</strong><br /><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>TanStack Query</code></td>
@@ -107,7 +107,7 @@ A full-stack booking product built around one promise: a seat stays yours while 
 
 ## Experience & education
 
-<table>
+<table width="100%">
   <tbody>
     <tr><td><strong>Frontend Developer Intern</strong><br />LizAl Vietnam · Ho Chi Minh City</td><td align="right">Jun–Aug 2026</td></tr>
     <tr><td><strong>Frontend Tutor</strong><br />FUNiX Center</td><td align="right">2023–2026</td></tr>

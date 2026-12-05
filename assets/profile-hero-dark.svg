@@ -13,15 +13,8 @@
   <text x="38" y="250" fill="#a8b7cb" font-family="Segoe UI,Arial,sans-serif" font-size="15">I build full-stack web products with React,</text>
   <text x="38" y="274" fill="#a8b7cb" font-family="Segoe UI,Arial,sans-serif" font-size="15">Next.js and Node.js, from the first interaction</text>
   <text x="38" y="298" fill="#a8b7cb" font-family="Segoe UI,Arial,sans-serif" font-size="15">to deployment.</text>
-  <rect x="36" y="327" width="228" height="44" rx="11" fill="#ff8ba3"/>
-  <text x="54" y="355" fill="#29101b" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Explore selected work</text>
-  <text x="239" y="355" fill="#29101b" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">↘</text>
-  <rect x="276" y="327" width="134" height="44" rx="11" fill="#0b1220" stroke="#40536c"/>
-  <text x="295" y="355" fill="#f3f7fc" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Portfolio</text>
-  <text x="375" y="355" fill="#91b7f8" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">↗</text>
-  <text x="38" y="407" fill="#8393a9" font-family="Consolas,monospace" font-size="10" letter-spacing=".5">UIT · INFORMATION TECHNOLOGY</text>
-  <text x="275" y="407" fill="#8393a9" font-family="Consolas,monospace" font-size="10">/</text>
-  <text x="293" y="407" fill="#8393a9" font-family="Consolas,monospace" font-size="10" letter-spacing=".3">FRONTEND TO INFRASTRUCTURE</text>
+  <path d="M38 330H410" stroke="#23334a"/>
+  <text x="38" y="358" fill="#8393a9" font-family="Consolas,monospace" font-size="10" letter-spacing=".4">UIT · INFORMATION TECHNOLOGY  /  FRONTEND TO INFRASTRUCTURE</text>
 
   <rect x="518" y="24" width="416" height="410" rx="18" fill="#111c2d" stroke="#33445c"/>
   <rect x="520" y="115" width="412" height="317" fill="url(#flow-grid)"/>

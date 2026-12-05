@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=b22f55
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=ff8ba3
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23b22f55&color_dots=%23e8eef8,%23cfddf5,%23a9c3f0,%236f98e6,%232b5fc7
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff8ba3&color_dots=%231b2739,%23253e62,%23315b8f,%234679bf,%2378a9f4
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

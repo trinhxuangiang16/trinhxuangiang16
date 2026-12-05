@@ -83,32 +83,38 @@ A full-stack booking product built around one promise: a seat stays yours while 
 
 ## The toolkit
 
-<p>
-  <strong>FRONTEND</strong> &nbsp; <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>TanStack Query</code><br />
-  <strong>BACKEND</strong> &nbsp; <code>Node.js</code> <code>Express</code> <code>REST</code> <code>JWT</code> <code>Zod</code><br />
-  <strong>DATA</strong> &nbsp; <code>MySQL</code> <code>MariaDB</code> <code>Prisma</code> <code>Redis</code><br />
-  <strong>DELIVERY</strong> &nbsp; <code>Docker</code> <code>GitHub Actions</code> <code>Azure</code> <code>Nginx</code> <code>Vercel</code>
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-toolkit-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-toolkit-light.svg" />
+    <img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-toolkit-light.svg" alt="Frontend, backend, data and delivery toolkit" width="100%" />
+  </picture>
+</div>
 
 ## Interface experiments
 
 <p align="center">
   <a href="https://studio-agent-lading-page.vercel.app/"><img src="https://img.shields.io/badge/STUDIO_AGENT-OPEN-B22F55?style=for-the-badge&amp;labelColor=202a39" alt="Open Studio Agent" /></a>
+  &nbsp;&nbsp;
   <a href="https://3d-ui-smooth-landing-page.vercel.app/"><img src="https://img.shields.io/badge/3D_SMOOTH_UI-OPEN-2458D3?style=for-the-badge&amp;labelColor=202a39" alt="Open 3D Smooth UI" /></a>
+  &nbsp;&nbsp;
   <a href="https://aurum-art-lading-page.vercel.app/"><img src="https://img.shields.io/badge/AURUM_ART-OPEN-7257C8?style=for-the-badge&amp;labelColor=202a39" alt="Open Aurum Art" /></a>
+  &nbsp;&nbsp;
   <a href="https://neo-brutal-ai-landing-page.vercel.app/"><img src="https://img.shields.io/badge/NEO_BRUTAL_AI-OPEN-59677d?style=for-the-badge&amp;labelColor=202a39" alt="Open Neo-Brutal AI" /></a>
 </p>
 
 ## Experience & education
 
-<p>
-  <code>2026</code> <strong>Frontend Developer Intern</strong> · LizAl Vietnam · Ho Chi Minh City<br />
-  <code>2023–2026</code> <strong>Frontend Tutor</strong> · FUNiX Center<br />
-  <code>2025–2027</code> <strong>Information Technology</strong> · University of Information Technology (UIT)<br />
-  <code>2025–2026</code> <strong>Fullstack Developer Certificate</strong> · CyberSoft
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-experience-light.svg" />
+    <img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/profile-experience-light.svg" alt="Frontend Developer Intern at LizAl Vietnam, 2026; Frontend Tutor at FUNiX Center, 2023 to 2026; Information Technology at UIT, 2025 to 2027; Fullstack Developer Certificate from CyberSoft, 2025 to 2026." width="100%" />
+  </picture>
+</div>
 
 <p align="center">
   <a href="mailto:trinhgiang.dev16@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-B22F55?style=for-the-badge&amp;labelColor=202a39" alt="Email Trinh Xuan Giang" /></a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/giang-tr%E1%BB%8Bnh-650551372"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2458D3?style=for-the-badge&amp;labelColor=202a39" alt="Connect on LinkedIn" /></a>
 </p>

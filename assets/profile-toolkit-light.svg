@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering toolkit</title>
+  <desc id="desc">Frontend: React, Next.js, TypeScript, Tailwind CSS and TanStack Query. Backend: Node.js, Express, REST, JWT and Zod. Data: MySQL, MariaDB, Prisma and Redis. Delivery: Docker, GitHub Actions, Azure, Nginx and Vercel.</desc>
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="#ffffff" stroke="#cfdae8"/>
+  <path d="M480 22V218M24 120H936" stroke="#e1e8f1"/>
+  <text x="28" y="39" fill="#a82c4e" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.1">FRONTEND</text>
+  <text x="500" y="39" fill="#214ea8" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.1">BACKEND</text>
+  <text x="28" y="149" fill="#214ea8" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.1">DATA</text>
+  <text x="500" y="149" fill="#a82c4e" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.1">DELIVERY</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#182335">
+    <g><rect x="28" y="53" width="64" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="40" cy="68" r="3.5" fill="#2458d3"/><text x="49" y="72">React</text></g>
+    <g><rect x="100" y="53" width="72" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="112" cy="68" r="3.5" fill="#a82c4e"/><text x="121" y="72">Next.js</text></g>
+    <g><rect x="180" y="53" width="94" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="192" cy="68" r="3.5" fill="#2458d3"/><text x="201" y="72">TypeScript</text></g>
+    <g><rect x="282" y="53" width="74" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="294" cy="68" r="3.5" fill="#18806d"/><text x="303" y="72">Tailwind</text></g>
+    <g><rect x="364" y="53" width="110" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="376" cy="68" r="3.5" fill="#7257c8"/><text x="385" y="72">TanStack Query</text></g>
+
+    <g><rect x="500" y="53" width="72" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="512" cy="68" r="3.5" fill="#18806d"/><text x="521" y="72">Node.js</text></g>
+    <g><rect x="580" y="53" width="72" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="592" cy="68" r="3.5" fill="#59677d"/><text x="601" y="72">Express</text></g>
+    <g><rect x="660" y="53" width="54" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="672" cy="68" r="3.5" fill="#2458d3"/><text x="681" y="72">REST</text></g>
+    <g><rect x="722" y="53" width="52" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="734" cy="68" r="3.5" fill="#a82c4e"/><text x="743" y="72">JWT</text></g>
+    <g><rect x="782" y="53" width="52" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="794" cy="68" r="3.5" fill="#7257c8"/><text x="803" y="72">Zod</text></g>
+
+    <g><rect x="28" y="163" width="72" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="40" cy="178" r="3.5" fill="#2458d3"/><text x="49" y="182">MySQL</text></g>
+    <g><rect x="108" y="163" width="82" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="120" cy="178" r="3.5" fill="#18806d"/><text x="129" y="182">MariaDB</text></g>
+    <g><rect x="198" y="163" width="72" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="210" cy="178" r="3.5" fill="#a82c4e"/><text x="219" y="182">Prisma</text></g>
+    <g><rect x="278" y="163" width="64" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="290" cy="178" r="3.5" fill="#7257c8"/><text x="299" y="182">Redis</text></g>
+
+    <g><rect x="500" y="163" width="72" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="512" cy="178" r="3.5" fill="#2458d3"/><text x="521" y="182">Docker</text></g>
+    <g><rect x="580" y="163" width="118" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="592" cy="178" r="3.5" fill="#59677d"/><text x="601" y="182">GitHub Actions</text></g>
+    <g><rect x="706" y="163" width="62" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="718" cy="178" r="3.5" fill="#2458d3"/><text x="727" y="182">Azure</text></g>
+    <g><rect x="776" y="163" width="70" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="788" cy="178" r="3.5" fill="#18806d"/><text x="797" y="182">Nginx</text></g>
+    <g><rect x="854" y="163" width="66" height="30" rx="8" fill="#eef3fa" stroke="#cfdae8"/><circle cx="866" cy="178" r="3.5" fill="#a82c4e"/><text x="875" y="182">Vercel</text></g>
+  </g>
+</svg>

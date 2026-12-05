@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title desc">
+  <title id="title">Experience and education</title>
+  <desc id="desc">Frontend Developer Intern at LizAl Vietnam, June to August 2026. Frontend Tutor at FUNiX Center, 2023 to 2026. Information Technology at UIT, 2025 to 2027. Fullstack Developer Certificate from CyberSoft, 2025 to 2026.</desc>
+  <rect x="1" y="1" width="958" height="280" rx="16" fill="#ffffff" stroke="#cfdae8"/>
+  <path d="M31 48V232" stroke="#cfdae8" stroke-width="2"/>
+  <path d="M52 82H936M52 142H936M52 202H936" stroke="#e1e8f1"/>
+  <circle cx="31" cy="48" r="5" fill="#b22f55"/><circle cx="31" cy="108" r="5" fill="#2458d3"/><circle cx="31" cy="168" r="5" fill="#2458d3"/><circle cx="31" cy="228" r="5" fill="#b22f55"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="54" y="48" fill="#182335" font-size="14" font-weight="700">Frontend Developer Intern</text>
+    <text x="54" y="68" fill="#4d5d75" font-size="11">LizAl Vietnam · Ho Chi Minh City</text>
+    <rect x="788" y="31" width="144" height="30" rx="8" fill="#f9e8ee"/><text x="860" y="50" text-anchor="middle" fill="#a82c4e" font-family="Consolas,monospace" font-size="10" font-weight="700">JUN–AUG 2026</text>
+
+    <text x="54" y="108" fill="#182335" font-size="14" font-weight="700">Frontend Tutor</text>
+    <text x="54" y="128" fill="#4d5d75" font-size="11">FUNiX Center</text>
+    <rect x="788" y="91" width="144" height="30" rx="8" fill="#e9f0ff"/><text x="860" y="110" text-anchor="middle" fill="#214ea8" font-family="Consolas,monospace" font-size="10" font-weight="700">2023–2026</text>
+
+    <text x="54" y="168" fill="#182335" font-size="14" font-weight="700">Information Technology</text>
+    <text x="54" y="188" fill="#4d5d75" font-size="11">University of Information Technology (UIT)</text>
+    <rect x="788" y="151" width="144" height="30" rx="8" fill="#e9f0ff"/><text x="860" y="170" text-anchor="middle" fill="#214ea8" font-family="Consolas,monospace" font-size="10" font-weight="700">2025–2027</text>
+
+    <text x="54" y="228" fill="#182335" font-size="14" font-weight="700">Fullstack Developer Certificate</text>
+    <text x="54" y="248" fill="#4d5d75" font-size="11">CyberSoft</text>
+    <rect x="788" y="211" width="144" height="30" rx="8" fill="#f9e8ee"/><text x="860" y="230" text-anchor="middle" fill="#a82c4e" font-family="Consolas,monospace" font-size="10" font-weight="700">2025–2026</text>
+  </g>
+</svg>

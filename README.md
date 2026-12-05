@@ -69,7 +69,7 @@ A full-stack booking product built around one promise: a seat stays yours while 
       <td width="50%" valign="top">
         <p><sub>03 / COMMERCE</sub></p>
         <h3>Boutique</h3>
-        <a href="https://shop.trinhxuangiang.me/"><img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/boutique-store.png" alt="Boutique premium devices storefront screenshot" width="100%" /></a>
+        <a href="https://shop.trinhxuangiang.me/"><img src="https://raw.githubusercontent.com/trinhxuangiang16/trinhxuangiang16/main/assets/boutique-store-card.png" alt="Boutique premium devices storefront screenshot" width="100%" /></a>
         <p>An Apple-device storefront with a complete product browsing and cart flow, plus a client-side auth sandbox.</p>
         <p><code>React</code> <code>TypeScript</code> <code>currency.js</code></p>
         <p>
